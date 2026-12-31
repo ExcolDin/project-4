@@ -48,6 +48,7 @@
       animation: arrive .8s cubic-bezier(.2,.8,.2,1) both;
     }
     .eyebrow {
+      /* shared page navigation */
       display: inline-flex; align-items: center; gap: 9px;
       padding: 8px 13px; margin-bottom: 23px;
       color: #d7d4f3; font-size: .73rem; font-weight: 700;
@@ -75,6 +76,11 @@
 </head>
 <body>
   <div class="stars" aria-hidden="true"></div>
+  <nav aria-label="Main navigation" style="position:fixed;z-index:2;top:24px;right:clamp(18px,5vw,56px);display:flex;gap:8px">
+    <a href="index.html" aria-current="page" style="padding:10px 14px;color:#d6d2f1;text-decoration:none;border:1px solid #ffffff20;border-radius:999px;background:#ffffff0a">Home</a>
+    <a href="about.html" style="padding:10px 14px;color:#d6d2f1;text-decoration:none;border:1px solid #ffffff20;border-radius:999px;background:#ffffff0a">About</a>
+    <a href="contact.html" style="padding:10px 14px;color:#d6d2f1;text-decoration:none;border:1px solid #ffffff20;border-radius:999px;background:#ffffff0a">Contact</a>
+  </nav>
   <main aria-labelledby="greeting">
     <div class="eyebrow">A fresh beginning</div>
     <h1 id="greeting">Hello,<br>World<span class="sparkle" aria-hidden="true">✦</span></h1>
